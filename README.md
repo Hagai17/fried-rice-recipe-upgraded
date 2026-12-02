@@ -1,0 +1,7 @@
+# Golden Yolk Rice, Miso Butter, Lap Cheong
+
+[![badge](https://make.fun/badge/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e.svg)](https://make.fun/bounty/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e)
+[![rank](https://make.fun/badge/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e/Hagai17/fried-rice-recipe-upgraded/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e)
+[![reward](https://make.fun/badge/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e/Hagai17/fried-rice-recipe-upgraded/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e)
+
+A single-file TypeScript program that writes one complete fried rice recipe to `/output/entry.txt`: golden yolk-coated rice, miso brown butter and caramelised lap cheong, with exact sauce amounts, timed steps, two variations and three tips for grains that stay separate, smoky and never soggy. Deterministic — no clock, no randomness, no network — so repeated runs write byte-identical output.
